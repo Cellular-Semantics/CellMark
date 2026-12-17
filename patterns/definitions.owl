@@ -7,8 +7,8 @@ Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
 
 
 Ontology(<http://purl.obolibrary.org/obo/clm/patterns/definitions.owl>
-<http://purl.obolibrary.org/obo/clm/releases/2025-12-15/patterns/definitions.owl>
-Annotation(owl:versionInfo "2025-12-15")
+<http://purl.obolibrary.org/obo/clm/releases/2026-12-17/patterns/definitions.owl>
+Annotation(owl:versionInfo "2026-12-17")
 
 Declaration(Class(<http://identifiers.org/ensembl/ENSG00000006128>))
 Declaration(Class(<http://identifiers.org/ensembl/ENSG00000010327>))
@@ -759,16 +759,16 @@ SubClassOf(<http://purl.obolibrary.org/obo/CL_0000583> ObjectSomeValuesFrom(<htt
 # Class: <http://purl.obolibrary.org/obo/CL_0000751> (<http://purl.obolibrary.org/obo/CL_0000751>)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/RO_0002175> <http://purl.obolibrary.org/obo/CL_0000751> <http://purl.obolibrary.org/obo/NCBITaxon_9606>)
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_0000751> "The marker set CDHR3, PRKCA-AS1 can identify the Human cell type http://purl.obolibrary.org/obo/CL_0000751 in the retina with a confidence of 0.929575519 (NS-Forest FBeta value).")
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_0000751> "The marker set ENSG00000227681, C16orf74 can identify the Human cell type http://purl.obolibrary.org/obo/CL_0000751 in the retina with a confidence of 0.907779697 (NS-Forest FBeta value).")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_0000751> "The marker set CDHR3, PRKCA-AS1 can identify the Human cell type rod bipolar cell in the retina with a confidence of 0.929575519 (NS-Forest FBeta value).")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_0000751> "The marker set ENSG00000227681, C16orf74 can identify the Human cell type rod bipolar cell in the retina with a confidence of 0.907779697 (NS-Forest FBeta value).")
 SubClassOf(<http://purl.obolibrary.org/obo/CL_0000751> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0015004> <http://purl.obolibrary.org/obo/CLM_1001251>))
 SubClassOf(<http://purl.obolibrary.org/obo/CL_0000751> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0015004> <http://purl.obolibrary.org/obo/CLM_1001266>))
 
 # Class: <http://purl.obolibrary.org/obo/CL_0000752> (<http://purl.obolibrary.org/obo/CL_0000752>)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/RO_0002175> <http://purl.obolibrary.org/obo/CL_0000752> <http://purl.obolibrary.org/obo/NCBITaxon_9606>)
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_0000752> "The marker set COL19A1, DOK5 can identify the Human cell type http://purl.obolibrary.org/obo/CL_0000752 in the retina with a confidence of 0.843060252 (NS-Forest FBeta value).")
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_0000752> "The marker set DOK5, ST6GALNAC3 can identify the Human cell type http://purl.obolibrary.org/obo/CL_0000752 in the retina with a confidence of 0.782434709 (NS-Forest FBeta value).")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_0000752> "The marker set COL19A1, DOK5 can identify the Human cell type cone retinal bipolar cell in the retina with a confidence of 0.843060252 (NS-Forest FBeta value).")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_0000752> "The marker set DOK5, ST6GALNAC3 can identify the Human cell type cone retinal bipolar cell in the retina with a confidence of 0.782434709 (NS-Forest FBeta value).")
 SubClassOf(<http://purl.obolibrary.org/obo/CL_0000752> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0015004> <http://purl.obolibrary.org/obo/CLM_1001241>))
 SubClassOf(<http://purl.obolibrary.org/obo/CL_0000752> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0015004> <http://purl.obolibrary.org/obo/CLM_1001261>))
 
@@ -955,8 +955,8 @@ SubClassOf(<http://purl.obolibrary.org/obo/CL_4033005> ObjectSomeValuesFrom(<htt
 # Class: <http://purl.obolibrary.org/obo/CL_4033019> (<http://purl.obolibrary.org/obo/CL_4033019>)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/RO_0002175> <http://purl.obolibrary.org/obo/CL_4033019> <http://purl.obolibrary.org/obo/NCBITaxon_9606>)
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_4033019> "The marker set SORCS3, TAFA1 can identify the Human cell type http://purl.obolibrary.org/obo/CL_4033019 in the retina with a confidence of 0.709302326 (NS-Forest FBeta value).")
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_4033019> "The marker set TAFA1, ENSG00000250971 can identify the Human cell type http://purl.obolibrary.org/obo/CL_4033019 in the retina with a confidence of 0.797269292 (NS-Forest FBeta value).")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_4033019> "The marker set SORCS3, TAFA1 can identify the Human cell type ON-blue cone bipolar cell in the retina with a confidence of 0.709302326 (NS-Forest FBeta value).")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_4033019> "The marker set TAFA1, ENSG00000250971 can identify the Human cell type ON-blue cone bipolar cell in the retina with a confidence of 0.797269292 (NS-Forest FBeta value).")
 SubClassOf(<http://purl.obolibrary.org/obo/CL_4033019> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0015004> <http://purl.obolibrary.org/obo/CLM_1001250>))
 SubClassOf(<http://purl.obolibrary.org/obo/CL_4033019> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0015004> <http://purl.obolibrary.org/obo/CLM_1001259>))
 
@@ -975,72 +975,72 @@ SubClassOf(<http://purl.obolibrary.org/obo/CL_4033023> ObjectSomeValuesFrom(<htt
 # Class: <http://purl.obolibrary.org/obo/CL_4033027> (<http://purl.obolibrary.org/obo/CL_4033027>)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/RO_0002175> <http://purl.obolibrary.org/obo/CL_4033027> <http://purl.obolibrary.org/obo/NCBITaxon_9606>)
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_4033027> "The marker set LAMA3, EBF1 can identify the Human cell type http://purl.obolibrary.org/obo/CL_4033027 in the retina with a confidence of 0.917474411 (NS-Forest FBeta value).")
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_4033027> "The marker set NXPH2, EBF1 can identify the Human cell type http://purl.obolibrary.org/obo/CL_4033027 in the retina with a confidence of 0.752547687 (NS-Forest FBeta value).")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_4033027> "The marker set LAMA3, EBF1 can identify the Human cell type diffuse bipolar 1 cell in the retina with a confidence of 0.917474411 (NS-Forest FBeta value).")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_4033027> "The marker set NXPH2, EBF1 can identify the Human cell type diffuse bipolar 1 cell in the retina with a confidence of 0.752547687 (NS-Forest FBeta value).")
 SubClassOf(<http://purl.obolibrary.org/obo/CL_4033027> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0015004> <http://purl.obolibrary.org/obo/CLM_1001243>))
 SubClassOf(<http://purl.obolibrary.org/obo/CL_4033027> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0015004> <http://purl.obolibrary.org/obo/CLM_1001254>))
 
 # Class: <http://purl.obolibrary.org/obo/CL_4033028> (<http://purl.obolibrary.org/obo/CL_4033028>)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/RO_0002175> <http://purl.obolibrary.org/obo/CL_4033028> <http://purl.obolibrary.org/obo/NCBITaxon_9606>)
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_4033028> "The marker set ENSG00000243004, ENSG00000249803 can identify the Human cell type http://purl.obolibrary.org/obo/CL_4033028 in the retina with a confidence of 0.770513807 (NS-Forest FBeta value).")
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_4033028> "The marker set TAFA4, DSCAM can identify the Human cell type http://purl.obolibrary.org/obo/CL_4033028 in the retina with a confidence of 0.886091243 (NS-Forest FBeta value).")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_4033028> "The marker set ENSG00000243004, ENSG00000249803 can identify the Human cell type diffuse bipolar 2 cell in the retina with a confidence of 0.770513807 (NS-Forest FBeta value).")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_4033028> "The marker set TAFA4, DSCAM can identify the Human cell type diffuse bipolar 2 cell in the retina with a confidence of 0.886091243 (NS-Forest FBeta value).")
 SubClassOf(<http://purl.obolibrary.org/obo/CL_4033028> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0015004> <http://purl.obolibrary.org/obo/CLM_1001245>))
 SubClassOf(<http://purl.obolibrary.org/obo/CL_4033028> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0015004> <http://purl.obolibrary.org/obo/CLM_1001258>))
 
 # Class: <http://purl.obolibrary.org/obo/CL_4033029> (<http://purl.obolibrary.org/obo/CL_4033029>)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/RO_0002175> <http://purl.obolibrary.org/obo/CL_4033029> <http://purl.obolibrary.org/obo/NCBITaxon_9606>)
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_4033029> "The marker set ENSG00000267109 can identify the Human cell type http://purl.obolibrary.org/obo/CL_4033029 in the retina with a confidence of 0.848827502 (NS-Forest FBeta value).")
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_4033029> "The marker set ERBB4 can identify the Human cell type http://purl.obolibrary.org/obo/CL_4033029 in the retina with a confidence of 0.949243066 (NS-Forest FBeta value).")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_4033029> "The marker set ENSG00000267109 can identify the Human cell type diffuse bipolar 3a cell in the retina with a confidence of 0.848827502 (NS-Forest FBeta value).")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_4033029> "The marker set ERBB4 can identify the Human cell type diffuse bipolar 3a cell in the retina with a confidence of 0.949243066 (NS-Forest FBeta value).")
 SubClassOf(<http://purl.obolibrary.org/obo/CL_4033029> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0015004> <http://purl.obolibrary.org/obo/CLM_1001249>))
 SubClassOf(<http://purl.obolibrary.org/obo/CL_4033029> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0015004> <http://purl.obolibrary.org/obo/CLM_1001260>))
 
 # Class: <http://purl.obolibrary.org/obo/CL_4033030> (<http://purl.obolibrary.org/obo/CL_4033030>)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/RO_0002175> <http://purl.obolibrary.org/obo/CL_4033030> <http://purl.obolibrary.org/obo/NCBITaxon_9606>)
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_4033030> "The marker set ABCA4, DPP10 can identify the Human cell type http://purl.obolibrary.org/obo/CL_4033030 in the retina with a confidence of 0.765019652 (NS-Forest FBeta value).")
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_4033030> "The marker set MEIS2, ENSG00000242021 can identify the Human cell type http://purl.obolibrary.org/obo/CL_4033030 in the retina with a confidence of 0.821782012 (NS-Forest FBeta value).")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_4033030> "The marker set ABCA4, DPP10 can identify the Human cell type diffuse bipolar 3b cell in the retina with a confidence of 0.765019652 (NS-Forest FBeta value).")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_4033030> "The marker set MEIS2, ENSG00000242021 can identify the Human cell type diffuse bipolar 3b cell in the retina with a confidence of 0.821782012 (NS-Forest FBeta value).")
 SubClassOf(<http://purl.obolibrary.org/obo/CL_4033030> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0015004> <http://purl.obolibrary.org/obo/CLM_1001242>))
 SubClassOf(<http://purl.obolibrary.org/obo/CL_4033030> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0015004> <http://purl.obolibrary.org/obo/CLM_1001253>))
 
 # Class: <http://purl.obolibrary.org/obo/CL_4033032> (<http://purl.obolibrary.org/obo/CL_4033032>)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/RO_0002175> <http://purl.obolibrary.org/obo/CL_4033032> <http://purl.obolibrary.org/obo/NCBITaxon_9606>)
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_4033032> "The marker set ENSG00000275443 can identify the Human cell type http://purl.obolibrary.org/obo/CL_4033032 in the retina with a confidence of 0.817444508 (NS-Forest FBeta value).")
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_4033032> "The marker set ENSG00000275443 can identify the Human cell type http://purl.obolibrary.org/obo/CL_4033032 in the retina with a confidence of 0.877512571 (NS-Forest FBeta value).")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_4033032> "The marker set ENSG00000275443 can identify the Human cell type diffuse bipolar 6 cell in the retina with a confidence of 0.817444508 (NS-Forest FBeta value).")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_4033032> "The marker set ENSG00000275443 can identify the Human cell type diffuse bipolar 6 cell in the retina with a confidence of 0.877512571 (NS-Forest FBeta value).")
 SubClassOf(<http://purl.obolibrary.org/obo/CL_4033032> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0015004> <http://purl.obolibrary.org/obo/CLM_1001244>))
 SubClassOf(<http://purl.obolibrary.org/obo/CL_4033032> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0015004> <http://purl.obolibrary.org/obo/CLM_1001257>))
 
 # Class: <http://purl.obolibrary.org/obo/CL_4033033> (<http://purl.obolibrary.org/obo/CL_4033033>)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/RO_0002175> <http://purl.obolibrary.org/obo/CL_4033033> <http://purl.obolibrary.org/obo/NCBITaxon_9606>)
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_4033033> "The marker set NKAIN3, TAFA4 can identify the Human cell type http://purl.obolibrary.org/obo/CL_4033033 in the retina with a confidence of 0.915774104 (NS-Forest FBeta value).")
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_4033033> "The marker set SCG2, TAFA4 can identify the Human cell type http://purl.obolibrary.org/obo/CL_4033033 in the retina with a confidence of 0.891115106 (NS-Forest FBeta value).")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_4033033> "The marker set NKAIN3, TAFA4 can identify the Human cell type flat midget bipolar cell in the retina with a confidence of 0.915774104 (NS-Forest FBeta value).")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_4033033> "The marker set SCG2, TAFA4 can identify the Human cell type flat midget bipolar cell in the retina with a confidence of 0.891115106 (NS-Forest FBeta value).")
 SubClassOf(<http://purl.obolibrary.org/obo/CL_4033033> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0015004> <http://purl.obolibrary.org/obo/CLM_1001247>))
 SubClassOf(<http://purl.obolibrary.org/obo/CL_4033033> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0015004> <http://purl.obolibrary.org/obo/CLM_1001262>))
 
 # Class: <http://purl.obolibrary.org/obo/CL_4033034> (<http://purl.obolibrary.org/obo/CL_4033034>)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/RO_0002175> <http://purl.obolibrary.org/obo/CL_4033034> <http://purl.obolibrary.org/obo/NCBITaxon_9606>)
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_4033034> "The marker set PTPRT, CARMIL1 can identify the Human cell type http://purl.obolibrary.org/obo/CL_4033034 in the retina with a confidence of 0.80078521 (NS-Forest FBeta value).")
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_4033034> "The marker set RELN, ENSG00000271860 can identify the Human cell type http://purl.obolibrary.org/obo/CL_4033034 in the retina with a confidence of 0.884807812 (NS-Forest FBeta value).")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_4033034> "The marker set PTPRT, CARMIL1 can identify the Human cell type invaginating midget bipolar cell in the retina with a confidence of 0.80078521 (NS-Forest FBeta value).")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_4033034> "The marker set RELN, ENSG00000271860 can identify the Human cell type invaginating midget bipolar cell in the retina with a confidence of 0.884807812 (NS-Forest FBeta value).")
 SubClassOf(<http://purl.obolibrary.org/obo/CL_4033034> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0015004> <http://purl.obolibrary.org/obo/CLM_1001252>))
 SubClassOf(<http://purl.obolibrary.org/obo/CL_4033034> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0015004> <http://purl.obolibrary.org/obo/CLM_1001264>))
 
 # Class: <http://purl.obolibrary.org/obo/CL_4033035> (<http://purl.obolibrary.org/obo/CL_4033035>)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/RO_0002175> <http://purl.obolibrary.org/obo/CL_4033035> <http://purl.obolibrary.org/obo/NCBITaxon_9606>)
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_4033035> "The marker set UTRN can identify the Human cell type http://purl.obolibrary.org/obo/CL_4033035 in the retina with a confidence of 0.808459341 (NS-Forest FBeta value).")
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_4033035> "The marker set UTRN, NTRK3 can identify the Human cell type http://purl.obolibrary.org/obo/CL_4033035 in the retina with a confidence of 0.725035162 (NS-Forest FBeta value).")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_4033035> "The marker set UTRN can identify the Human cell type giant bipolar cell in the retina with a confidence of 0.808459341 (NS-Forest FBeta value).")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_4033035> "The marker set UTRN, NTRK3 can identify the Human cell type giant bipolar cell in the retina with a confidence of 0.725035162 (NS-Forest FBeta value).")
 SubClassOf(<http://purl.obolibrary.org/obo/CL_4033035> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0015004> <http://purl.obolibrary.org/obo/CLM_1001248>))
 SubClassOf(<http://purl.obolibrary.org/obo/CL_4033035> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0015004> <http://purl.obolibrary.org/obo/CLM_1001265>))
 
 # Class: <http://purl.obolibrary.org/obo/CL_4033036> (<http://purl.obolibrary.org/obo/CL_4033036>)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/RO_0002175> <http://purl.obolibrary.org/obo/CL_4033036> <http://purl.obolibrary.org/obo/NCBITaxon_9606>)
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_4033036> "The marker set ARHGAP6, ENSG00000278254 can identify the Human cell type http://purl.obolibrary.org/obo/CL_4033036 in the retina with a confidence of 0.785018957 (NS-Forest FBeta value).")
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_4033036> "The marker set ENSG00000278254, ERBB4 can identify the Human cell type http://purl.obolibrary.org/obo/CL_4033036 in the retina with a confidence of 0.722779636 (NS-Forest FBeta value).")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_4033036> "The marker set ARHGAP6, ENSG00000278254 can identify the Human cell type OFFx cell in the retina with a confidence of 0.785018957 (NS-Forest FBeta value).")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_4033036> "The marker set ENSG00000278254, ERBB4 can identify the Human cell type OFFx cell in the retina with a confidence of 0.722779636 (NS-Forest FBeta value).")
 SubClassOf(<http://purl.obolibrary.org/obo/CL_4033036> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0015004> <http://purl.obolibrary.org/obo/CLM_1001240>))
 SubClassOf(<http://purl.obolibrary.org/obo/CL_4033036> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0015004> <http://purl.obolibrary.org/obo/CLM_1001255>))
 
@@ -1083,9 +1083,9 @@ SubClassOf(<http://purl.obolibrary.org/obo/CL_4033080> ObjectSomeValuesFrom(<htt
 # Class: <http://purl.obolibrary.org/obo/CL_4033095> (<http://purl.obolibrary.org/obo/CL_4033095>)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/RO_0002175> <http://purl.obolibrary.org/obo/CL_4033095> <http://purl.obolibrary.org/obo/NCBITaxon_9606>)
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_4033095> "The marker set LINC01915 can identify the Human cell type http://purl.obolibrary.org/obo/CL_4033095 in the retina with a confidence of 0.814956496 (NS-Forest FBeta value).")
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_4033095> "The marker set LINC01915 can identify the Human cell type http://purl.obolibrary.org/obo/CL_4033095 in the retina with a confidence of 0.871187664 (NS-Forest FBeta value).")
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_4033095> "The marker set PAM, LAMA2 can identify the Human cell type http://purl.obolibrary.org/obo/CL_4033095 in the retina with a confidence of 0.608139214 (NS-Forest FBeta value).")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_4033095> "The marker set LINC01915 can identify the Human cell type diffuse bipolar 4a cell in the retina with a confidence of 0.814956496 (NS-Forest FBeta value).")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_4033095> "The marker set LINC01915 can identify the Human cell type diffuse bipolar 4a cell in the retina with a confidence of 0.871187664 (NS-Forest FBeta value).")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_4033095> "The marker set PAM, LAMA2 can identify the Human cell type diffuse bipolar 4a cell in the retina with a confidence of 0.608139214 (NS-Forest FBeta value).")
 SubClassOf(<http://purl.obolibrary.org/obo/CL_4033095> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0015004> <http://purl.obolibrary.org/obo/CLM_1001239>))
 SubClassOf(<http://purl.obolibrary.org/obo/CL_4033095> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0015004> <http://purl.obolibrary.org/obo/CLM_1001246>))
 SubClassOf(<http://purl.obolibrary.org/obo/CL_4033095> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0015004> <http://purl.obolibrary.org/obo/CLM_1001263>))
@@ -1093,7 +1093,7 @@ SubClassOf(<http://purl.obolibrary.org/obo/CL_4033095> ObjectSomeValuesFrom(<htt
 # Class: <http://purl.obolibrary.org/obo/CL_4033096> (<http://purl.obolibrary.org/obo/CL_4033096>)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/RO_0002175> <http://purl.obolibrary.org/obo/CL_4033096> <http://purl.obolibrary.org/obo/NCBITaxon_9606>)
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_4033096> "The marker set PAM, LAMA2 can identify the Human cell type http://purl.obolibrary.org/obo/CL_4033096 in the retina with a confidence of 0.489741893 (NS-Forest FBeta value).")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://doi.org/10.5281/zenodo.11165918") rdfs:comment <http://purl.obolibrary.org/obo/CL_4033096> "The marker set PAM, LAMA2 can identify the Human cell type diffuse bipolar 4b cell in the retina with a confidence of 0.489741893 (NS-Forest FBeta value).")
 SubClassOf(<http://purl.obolibrary.org/obo/CL_4033096> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0015004> <http://purl.obolibrary.org/obo/CLM_1001256>))
 
 # Class: <http://purl.obolibrary.org/obo/CL_4042013> (<http://purl.obolibrary.org/obo/CL_4042013>)
