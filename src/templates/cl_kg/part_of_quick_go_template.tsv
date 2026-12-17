@@ -1,5 +1,5 @@
 ID	SYMBOL	GENE_PRODUCT_NAME	GO_TERM	GO EVIDENCE CODE	REFERENCE	TAXON ID	SUPERCLASS
-ID	A IAO:0000028	A rdfs:label	AI BFO:0000050	>A oboInOwl:evidence	>A oboInOwl:hasDbXref	AI RO:0002162	SC %
+ID	A IAO:0000028	A rdfs:label	SC 'part of' some %	>A oboInOwl:evidence	>A oboInOwl:hasDbXref	SC 'in taxon' some %	SC %
 https://identifiers.org/uniprot/O43504	LAMTOR5	Ragulator complex protein LAMTOR5	GO:0071986	IBA	GO_REF:0000033	http://purl.obolibrary.org/obo/NCBITaxon_9606	http://purl.obolibrary.org/obo/PR_000000001
 https://identifiers.org/uniprot/O43504	LAMTOR5	Ragulator complex protein LAMTOR5	GO:0071986	IDA	PMID:22980980	http://purl.obolibrary.org/obo/NCBITaxon_9606	http://purl.obolibrary.org/obo/PR_000000001
 https://identifiers.org/uniprot/O43504	LAMTOR5	Ragulator complex protein LAMTOR5	GO:0071986	IDA	PMID:28935770	http://purl.obolibrary.org/obo/NCBITaxon_9606	http://purl.obolibrary.org/obo/PR_000000001

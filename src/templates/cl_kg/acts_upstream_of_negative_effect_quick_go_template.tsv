@@ -1,5 +1,5 @@
 ID	SYMBOL	GENE_PRODUCT_NAME	GO_TERM	GO EVIDENCE CODE	REFERENCE	TAXON ID	SUPERCLASS
-ID	A IAO:0000028	A rdfs:label	AI RO:0004035	>A oboInOwl:evidence	>A oboInOwl:hasDbXref	AI RO:0002162	SC %
+ID	A IAO:0000028	A rdfs:label	SC 'acts upstream of, negative effect' some %	>A oboInOwl:evidence	>A oboInOwl:hasDbXref	SC 'in taxon' some %	SC %
 https://identifiers.org/uniprot/Q8JZM6	Tifab	TRAF-interacting protein with FHA domain-containing protein B	GO:0002224	IMP	PMID:26458771	http://purl.obolibrary.org/obo/NCBITaxon_10090	http://purl.obolibrary.org/obo/PR_000000001
 https://identifiers.org/uniprot/P18872	Gnao1	Guanine nucleotide-binding protein G(o) subunit alpha	GO:0006904	IMP	PMID:20622165	http://purl.obolibrary.org/obo/NCBITaxon_10090	http://purl.obolibrary.org/obo/PR_000000001
 https://identifiers.org/uniprot/O09039	Sh2b3	SH2B adapter protein 3	GO:0035162	IMP	PMID:14612394	http://purl.obolibrary.org/obo/NCBITaxon_10090	http://purl.obolibrary.org/obo/PR_000000001

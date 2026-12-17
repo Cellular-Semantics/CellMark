@@ -11,6 +11,8 @@ import pandas as pd
 import requests
 from SPARQLWrapper import JSON, SPARQLWrapper
 
+from template_relations import some
+
 DOWNLOAD_URL = "http://bio-bigdata.hrbmu.edu.cn/CellMarker/CellMarker_download_files/file/Cell_marker_Human.xlsx"
 LOCAL_GENE_DATA = "cell_marker_human.xlsx"
 OUTPUT_CSV = "cell_marker_human.csv"
@@ -196,12 +198,12 @@ def write_templates(marker_df: pd.DataFrame, directory: str) -> None:
             "ID\tSOURCE\tREFERENCE\tMARKER\tMARKER_SCORE\tCELL_RATIO\tTISSUE\tSPECIES\n"
         )
         out.write(
-            "ID\tA dcterms:source\tA dcterms:references\tAI BFO:0000051\t>AT CLM:0009998^^xsd:float\t>AT CLM:0010002^^xsd:float\tAI CLM:0009997\tAI CLM:0009996\n"
+            f"ID\tA dcterms:source\tA dcterms:references\t{some('BFO:0000051')}\t>AT CLM:0009998^^xsd:float\t>AT CLM:0010002^^xsd:float\tAI CLM:0009997\tAI CLM:0009996\n"
         )
 
         # MARKER-SET header
         mset_out.write("ID\tMarker_set\n")
-        mset_out.write("ID\tAI RO:0015004\n")
+        mset_out.write(f"ID\t{some('RO:0015004')}\n")
 
         # Iterate and write rows
         for row in marker_df.itertuples(index=False):

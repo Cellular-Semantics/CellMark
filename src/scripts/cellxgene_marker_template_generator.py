@@ -17,6 +17,8 @@ from urllib.request import Request, urlopen
 import requests
 from SPARQLWrapper import JSON, SPARQLWrapper
 
+from template_relations import some
+
 # Constants
 THRESHOLD = 1.0  # only include markers with score >= this value
 DOWNLOAD_URL = (
@@ -175,7 +177,7 @@ def write_templates(mapping: dict, directory: str) -> None:
        - Maps each deterministic UUID to its CL term IRI
        - Headers:
            Row 1: ID,Marker_set
-           Row 2: ID,AI RO:0015004
+           Row 2: ID,SC 'has characterizing marker set' some %
        - Rows: <cl_term>, <uuid>
 
     3) cellxgene_marker_template.tsv  (SECONDARY; unchanged)
@@ -211,12 +213,12 @@ def write_templates(mapping: dict, directory: str) -> None:
             "ID\tSOURCE\tREFERENCE\tMARKER\tMARKER_SCORE\tCELL_RATIO\tTISSUE\tSPECIES\n"
         )
         out.write(
-            "ID\tA dcterms:source\tA dcterms:references\tAI BFO:0000051\t>AT CLM:0009998^^xsd:float\t>AT CLM:0010002^^xsd:float\tAI CLM:0009997\tAI CLM:0009996\n"
+            f"ID\tA dcterms:source\tA dcterms:references\t{some('BFO:0000051')}\t>AT CLM:0009998^^xsd:float\t>AT CLM:0010002^^xsd:float\tAI CLM:0009997\tAI CLM:0009996\n"
         )
 
         # MARKER-SET header
         mset_out.write("ID\tMarker_set\n")
-        mset_out.write("ID\tAI RO:0015004\n")
+        mset_out.write(f"ID\t{some('RO:0015004')}\n")
 
         # Iterate and write rows
         for taxon_uri, tissues in mapping.items():

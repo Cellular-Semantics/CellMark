@@ -1,5 +1,5 @@
 ID	SYMBOL	GENE_PRODUCT_NAME	GO_TERM	GO EVIDENCE CODE	REFERENCE	TAXON ID	SUPERCLASS
-ID	A IAO:0000028	A rdfs:label	AI RO:0001025	>A oboInOwl:evidence	>A oboInOwl:hasDbXref	AI RO:0002162	SC %
+ID	A IAO:0000028	A rdfs:label	SC 'located in' some %	>A oboInOwl:evidence	>A oboInOwl:hasDbXref	SC 'in taxon' some %	SC %
 https://identifiers.org/uniprot/A0A087WVQ6	CLTC	Clathrin heavy chain	GO:0005764	IDA	GO_REF:0000052	http://purl.obolibrary.org/obo/NCBITaxon_9606	http://purl.obolibrary.org/obo/PR_000000001
 https://identifiers.org/uniprot/A0A087X1U5	RPS6KC1	Protein kinase domain-containing protein	GO:0005764	IDA	GO_REF:0000052	http://purl.obolibrary.org/obo/NCBITaxon_9606	http://purl.obolibrary.org/obo/PR_000000001
 https://identifiers.org/uniprot/A0A0A0MRI2	SNX6	Sorting nexin	GO:0005764	IDA	GO_REF:0000052	http://purl.obolibrary.org/obo/NCBITaxon_9606	http://purl.obolibrary.org/obo/PR_000000001

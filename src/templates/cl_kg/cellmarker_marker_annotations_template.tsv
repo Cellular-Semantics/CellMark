@@ -1,5 +1,5 @@
 ID	SOURCE	REFERENCE	MARKER	MARKER_SCORE	CELL_RATIO	TISSUE	SPECIES
-ID	A dcterms:source	A dcterms:references	AI BFO:0000051	>AT CLM:0009998^^xsd:float	>AT CLM:0010002^^xsd:float	AI CLM:0009997	AI CLM:0009996
+ID	A dcterms:source	A dcterms:references	SC 'has part' some %	>AT CLM:0009998^^xsd:float	>AT CLM:0010002^^xsd:float	AI CLM:0009997	AI CLM:0009996
 CLM:95a36578-af31-53ec-bf18-d4e287cb7624	http://bio-bigdata.hrbmu.edu.cn/CellMarker/	PMID:31982413	http://identifiers.org/ncbigene/10461			http://purl.obolibrary.org/obo/UBERON_0000916	http://purl.obolibrary.org/obo/NCBITaxon_9606
 CLM:95a36578-af31-53ec-bf18-d4e287cb7624	http://bio-bigdata.hrbmu.edu.cn/CellMarker/	PMID:31982413	http://identifiers.org/ncbigene/2215			http://purl.obolibrary.org/obo/UBERON_0000916	http://purl.obolibrary.org/obo/NCBITaxon_9606
 CLM:95a36578-af31-53ec-bf18-d4e287cb7624	http://bio-bigdata.hrbmu.edu.cn/CellMarker/	PMID:31982413	http://identifiers.org/ncbigene/4360			http://purl.obolibrary.org/obo/UBERON_0000916	http://purl.obolibrary.org/obo/NCBITaxon_9606
