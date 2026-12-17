@@ -1,5 +1,5 @@
 ID	SOURCE	REFERENCE	MARKER	MARKER_SCORE	CELL_RATIO	TISSUE	SPECIES
-ID	A dcterms:source	A dcterms:references	AI BFO:0000051	>AT CLM:0009998^^xsd:float	>AT CLM:0010002^^xsd:float	AI CLM:0009997	AI CLM:0009996
+ID	A dcterms:source	A dcterms:references	SC 'has part' some %	>AT CLM:0009998^^xsd:float	>AT CLM:0010002^^xsd:float	AI CLM:0009997	AI CLM:0009996
 CLM:3133d5bb-c64a-5e05-a19a-c3b2e2407d80	https://cellxgene.cziscience.com/gene-expression	https://doi.org/10.1101/2023.10.30.563174	http://identifiers.org/ncbigene/15165	1.1206555701967138	0.7392985584484537		http://purl.obolibrary.org/obo/NCBITaxon_10090
 CLM:0f935246-bd73-55b9-84cd-b9c2f6231d60	https://cellxgene.cziscience.com/gene-expression	https://doi.org/10.1101/2023.10.30.563174	http://identifiers.org/ncbigene/15165	1.1571858510664168	0.7392985584484537		http://purl.obolibrary.org/obo/NCBITaxon_10090
 CLM:9358fd79-d306-5a47-b6e1-c376cdc440d7	https://cellxgene.cziscience.com/gene-expression	https://doi.org/10.1101/2023.10.30.563174	http://identifiers.org/ncbigene/242384	4.158308472779304	0.9987443495730789		http://purl.obolibrary.org/obo/NCBITaxon_10090

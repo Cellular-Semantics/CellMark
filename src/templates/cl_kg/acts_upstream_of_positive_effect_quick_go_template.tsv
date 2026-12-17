@@ -1,5 +1,5 @@
 ID	SYMBOL	GENE_PRODUCT_NAME	GO_TERM	GO EVIDENCE CODE	REFERENCE	TAXON ID	SUPERCLASS
-ID	A IAO:0000028	A rdfs:label	AI RO:0004034	>A oboInOwl:evidence	>A oboInOwl:hasDbXref	AI RO:0002162	SC %
+ID	A IAO:0000028	A rdfs:label	SC 'acts upstream of, positive effect' some %	>A oboInOwl:evidence	>A oboInOwl:hasDbXref	SC 'in taxon' some %	SC %
 https://identifiers.org/uniprot/Q9HCE0	EPG5	Ectopic P granules protein 5 homolog	GO:0034162	IMP	PMID:29130391	http://purl.obolibrary.org/obo/NCBITaxon_9606	http://purl.obolibrary.org/obo/PR_000000001
 https://identifiers.org/uniprot/O00629	KPNA4	Importin subunit alpha-3	GO:0014046	IDA	PMID:32273471	http://purl.obolibrary.org/obo/NCBITaxon_9606	http://purl.obolibrary.org/obo/PR_000000001
 https://identifiers.org/uniprot/P21980	TGM2	Protein-glutamine gamma-glutamyltransferase 2	GO:0014046	IDA	PMID:32273471	http://purl.obolibrary.org/obo/NCBITaxon_9606	http://purl.obolibrary.org/obo/PR_000000001

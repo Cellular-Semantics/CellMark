@@ -1,5 +1,5 @@
 ID	SYMBOL	GENE_PRODUCT_NAME	GO_TERM	GO EVIDENCE CODE	REFERENCE	TAXON ID	SUPERCLASS
-ID	A IAO:0000028	A rdfs:label	AI RO:0002325	>A oboInOwl:evidence	>A oboInOwl:hasDbXref	AI RO:0002162	SC %
+ID	A IAO:0000028	A rdfs:label	SC 'colocalizes with' some %	>A oboInOwl:evidence	>A oboInOwl:hasDbXref	SC 'in taxon' some %	SC %
 https://identifiers.org/uniprot/A0A1B0GVQ0	SPAAR	Small regulatory polypeptide of amino acid response	GO:0046611	IDA	PMID:28024296	http://purl.obolibrary.org/obo/NCBITaxon_9606	http://purl.obolibrary.org/obo/PR_000000001
 https://identifiers.org/uniprot/A2AFS3	Elapor1	Endosome/lysosome-associated apoptosis and autophagy regulator 1	GO:0005764	IBA	GO_REF:0000033	http://purl.obolibrary.org/obo/NCBITaxon_10090	http://purl.obolibrary.org/obo/PR_000000001
 https://identifiers.org/uniprot/O60896	RAMP3	Receptor activity-modifying protein 3	GO:0005764	IDA	PMID:15613468	http://purl.obolibrary.org/obo/NCBITaxon_9606	http://purl.obolibrary.org/obo/PR_000000001

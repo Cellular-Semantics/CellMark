@@ -15,6 +15,9 @@ GENE_LIST = LungMAP LungCellAtlas Neocortex
 GENE_TABLES = $(patsubst %, $(TEMPLATESDIR)/%.tsv, $(GENE_LIST))
 GENE_TEMPLATE = $(TEMPLATESDIR)/genes.tsv
 GENE_TEMPLATE_CL = $(TEMPLATESDIR)/genes_cl.tsv
+# Relations used as 'SC <rel> some %' columns in the cl_kg templates. ROBOT only reads them as object
+# properties when they are declared (with labels) in its input; see scripts/template_relations.py.
+TEMPLATE_RELATIONS = $(TEMPLATESDIR)/cl_kg/template_relations.ofn
 ###################################################################################################################
 # Find all the cellxgene_markers template files in the templates directory
 CXG_TEMPLATES := $(wildcard $(TEMPLATESDIR)/cl_kg/cellxgene_marker_*.tsv)
@@ -44,8 +47,8 @@ clean_files:
 cellxgene_markers: $(COMPONENTSDIR)/cellxgene_markers.owl
 
 # Rule to generate the cellxgene_markers OWL file from the CellxGene marker template TSV
-$(TMPDIR)/cellxgene_markers_%.owl: $(TEMPLATESDIR)/cl_kg/cellxgene_marker_%.tsv
-	$(ROBOT) template \
+$(TMPDIR)/cellxgene_markers_%.owl: $(TEMPLATESDIR)/cl_kg/cellxgene_marker_%.tsv $(TEMPLATE_RELATIONS)
+	$(ROBOT) template --input $(TEMPLATE_RELATIONS) \
 		--template $< \
 		--add-prefixes template_prefixes.json \
 		--output $@
@@ -60,8 +63,8 @@ $(COMPONENTSDIR)/cellxgene_markers.owl: $(CXG_TEMPLATE_OWL_FILES)
 cellmarker_markers: $(COMPONENTSDIR)/cellmarker_markers.owl
 
 # Rule to generate the cellmarker_markers OWL file from the CellxGene marker template TSV
-$(TMPDIR)/cellmarker_markers_%.owl: $(TEMPLATESDIR)/cl_kg/cellmarker_marker_%.tsv
-	$(ROBOT) template \
+$(TMPDIR)/cellmarker_markers_%.owl: $(TEMPLATESDIR)/cl_kg/cellmarker_marker_%.tsv $(TEMPLATE_RELATIONS)
+	$(ROBOT) template --input $(TEMPLATE_RELATIONS) \
 		--template $< \
 		--add-prefixes template_prefixes.json \
 		--output $@
@@ -75,8 +78,9 @@ $(COMPONENTSDIR)/cellmarker_markers.owl: $(CELLMARKER_TEMPLATE_OWL_FILES)
 quick_go: $(COMPONENTSDIR)/quick_go_terms.owl
 
 # Rule to generate quick_go OWL file from each TSV template and write to TMPDIR
-$(TMPDIR)/%_quick_go.owl: $(TEMPLATESDIR)/cl_kg/%_quick_go_template.tsv
-	$(ROBOT) template --input https://purl.obolibrary.org/obo/go/go-base.owl --template $< \
+$(TMPDIR)/%_quick_go.owl: $(TEMPLATESDIR)/cl_kg/%_quick_go_template.tsv $(TEMPLATE_RELATIONS)
+	$(ROBOT) merge --input-iri https://purl.obolibrary.org/obo/go/go-base.owl --input $(TEMPLATE_RELATIONS) \
+		template --template $< \
 		--add-prefixes template_prefixes.json --output $@
 
 # Rule to merge all quick_go OWL files into a single quick_go_terms.owl

@@ -5,6 +5,8 @@ import pandas as pd
 from neo4j import GraphDatabase
 from io import StringIO
 
+from template_relations import some
+
 UNIPROT_PREFIX = "https://identifiers.org/uniprot/"
 
 script_dir = os.path.dirname(os.path.abspath(__file__))
@@ -106,7 +108,7 @@ def fetch_data_for_go_curie(go_curie):
 def process_qualifier_subset(df, qualifier, curie_mapping, base_first_row):
     subset_df = df[df["QUALIFIER"] == qualifier].copy()
     new_first_row = base_first_row.copy()
-    new_first_row["GO_TERM"] = "AI " + curie_mapping.get(qualifier, "")
+    new_first_row["GO_TERM"] = some(curie_mapping[qualifier])
     new_first_row.drop(columns=["QUALIFIER"], inplace=True)
     subset_df.drop(columns=["QUALIFIER"], inplace=True)
     return pd.concat([new_first_row, subset_df], ignore_index=True)
@@ -175,10 +177,10 @@ def main():
         "ID": "ID",
         "SYMBOL": "A IAO:0000028",
         "GENE_PRODUCT_NAME": "A rdfs:label",
-        "GO_TERM": "AI RO:0002264",
+        "GO_TERM": some("RO:0002264"),
         "GO EVIDENCE CODE": ">A oboInOwl:evidence",
         "REFERENCE": ">A oboInOwl:hasDbXref",
-        "TAXON ID": "AI RO:0002162",
+        "TAXON ID": some("RO:0002162"),
         "SUPERCLASS": "SC %",
         "QUALIFIER": "",
     }
