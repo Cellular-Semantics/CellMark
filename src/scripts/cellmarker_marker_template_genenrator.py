@@ -5,12 +5,12 @@ cellmarker_marker_template_generator.py
 
 """
 import os
-import uuid
 
 import pandas as pd
 import requests
 from SPARQLWrapper import JSON, SPARQLWrapper
 
+from marker_set_id import marker_set_id
 from template_relations import some
 
 DOWNLOAD_URL = "http://bio-bigdata.hrbmu.edu.cn/CellMarker/CellMarker_download_files/file/Cell_marker_Human.xlsx"
@@ -226,14 +226,10 @@ def write_templates(marker_df: pd.DataFrame, directory: str) -> None:
             if "ncbigene" not in str(gene).lower():
                 continue
 
-            # Deterministic UUID per (CL, tissue, species)
+            # Deterministic ID per (source, CL, tissue, species)
             key = (cl_term, uberon_uri, taxon_uri)
             if key not in emitted_marker_sets:
-                ms_uuid = str(
-                    uuid.uuid5(
-                        uuid.NAMESPACE_URL, f"{cl_term}|{uberon_uri}|{taxon_uri}"
-                    )
-                )
+                ms_uuid = marker_set_id("cellmarker", cl_term, uberon_uri, taxon_uri)
                 emitted_marker_sets[key] = ms_uuid
                 # Emit marker-set row: <CL IRI> <CLM:uuid>
                 mset_out.write(f"{cl_term}\tCLM:{ms_uuid}\n")
