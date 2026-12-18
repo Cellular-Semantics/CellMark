@@ -11,12 +11,12 @@ and generates both a remapped JSON (new_marker.json) and a ROBOT template TSV
 import gzip
 import json
 import os
-import uuid
 from urllib.request import Request, urlopen
 
 import requests
 from SPARQLWrapper import JSON, SPARQLWrapper
 
+from marker_set_id import marker_set_id
 from template_relations import some
 
 # Constants
@@ -170,7 +170,8 @@ def write_templates(mapping: dict, directory: str) -> None:
 
     Generates:
     1) cellxgene_marker_annotations_template.tsv  (PRIMARY)
-       - First column is a deterministic UUID for each (CL term, tissue, species) marker set
+       - First column is a deterministic UUID for each (source, CL term, tissue, species) marker set
+       - Marker sets without any NCBI Gene marker are left out of all files
        - Columns: ID, MARKER, MARKER_SCORE, CELL_RATIO, TISSUE, SPECIES, SOURCE, REFERENCE
 
     2) cellxgene_marker_set_template.tsv  (NEW)
@@ -200,7 +201,7 @@ def write_templates(mapping: dict, directory: str) -> None:
 
     unique_marker_set = set()
 
-    # Track UUIDs we’ve already emitted to the marker_set_template
+    # Track UUIDs we've already emitted to the marker_set_template
     # key = (cl_term, uberon_uri, taxon_uri) -> uuid_str
     emitted_marker_sets = {}
 
@@ -224,21 +225,11 @@ def write_templates(mapping: dict, directory: str) -> None:
         for taxon_uri, tissues in mapping.items():
             for uberon_uri, cl_map in tissues.items():
                 for cl_term, markers in cl_map.items():
-                    # Deterministic UUID based on the triple
+                    # Deterministic ID per (source, CL term, tissue, species)
                     key = (cl_term, uberon_uri, taxon_uri)
-                    if key not in emitted_marker_sets:
-                        ms_uuid = str(
-                            uuid.uuid5(
-                                uuid.NAMESPACE_URL,
-                                f"{cl_term}|{uberon_uri}|{taxon_uri}",
-                            )
-                        )
-                        emitted_marker_sets[key] = ms_uuid
-                        # Write marker set mapping row: <CL IRI> <UUID>
-                        mset_out.write(f"{cl_term}\tCLM:{ms_uuid}\n")
-                    else:
-                        ms_uuid = emitted_marker_sets[key]
+                    ms_uuid = marker_set_id("cellxgene", cl_term, uberon_uri, taxon_uri)
 
+                    rows = []
                     for m in markers:
                         gene = m.get("gene_iri", "")
                         gene_name = m.get("gene", "")
@@ -250,10 +241,18 @@ def write_templates(mapping: dict, directory: str) -> None:
                         # For secondary file later
                         unique_marker_set.add((gene, gene_name))
 
-                        # PRIMARY row now uses UUID instead of cl_term in first column
-                        out.write(
+                        rows.append(
                             f"CLM:{ms_uuid}\thttps://cellxgene.cziscience.com/gene-expression\thttps://doi.org/10.1101/2023.10.30.563174\t{gene}\t{score}\t{ratio}\t{uberon_uri}\t{taxon_uri}\n"
                         )
+
+                    # A marker set without genes would be an empty class in CL_KG: skip it
+                    if not rows:
+                        continue
+                    if key not in emitted_marker_sets:
+                        emitted_marker_sets[key] = ms_uuid
+                        # Write marker set mapping row: <CL IRI> <UUID>
+                        mset_out.write(f"{cl_term}\tCLM:{ms_uuid}\n")
+                    out.writelines(rows)
 
     # SECONDARY template (unchanged)
     with open(secondary_template, "w", encoding="utf-8") as sout:
