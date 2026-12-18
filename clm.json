@@ -13,9 +13,9 @@
         "val" : "Cell Markers Ontology"
       }, {
         "pred" : "http://www.w3.org/2002/07/owl#versionInfo",
-        "val" : "2026-12-17"
+        "val" : "2026-12-18"
       } ],
-      "version" : "http://purl.obolibrary.org/obo/clm/releases/2026-12-17/clm.json"
+      "version" : "http://purl.obolibrary.org/obo/clm/releases/2026-12-18/clm.json"
     },
     "nodes" : [ {
       "id" : "http://identifiers.org/ensembl/ENSG00000006128",
